@@ -1,3 +1,4 @@
+![CI](https://github.com/Faiz2468/aws-tag-compliance-checker/actions/workflows/ci.yml/badge.svg)
 # aws-tag-compliance-checker
 
 A small Python CLI that scans EC2 instances and S3 buckets for required tags and prints a compliance report. It exits with code 1 when any resource is non-compliant, so it can gate a CI pipeline.
